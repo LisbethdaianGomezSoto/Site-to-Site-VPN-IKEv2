@@ -1,69 +1,86 @@
-version 15.2
-service timestamps debug datetime msec
-service timestamps log datetime msec
+enable
+configure terminal
+
 hostname R1-LGOMEZ-0701
-no aaa new-model
-no ip icmp rate-limit unreachable
+
+interface FastEthernet0/0
+ no shutdown
+ exit
+
+interface FastEthernet0/0.10
+ encapsulation dot1Q 10
+ ip address 10.7.1.1 255.255.255.192
+ ip nat inside
+ no shutdown
+ exit
+
+interface FastEthernet0/1
+ ip address 200.7.1.2 255.255.255.252
+ ip nat outside
+ no shutdown
+ exit
+
 ip dhcp excluded-address 10.7.1.1 10.7.1.10
+
 ip dhcp pool USUARIOS
  network 10.7.1.0 255.255.255.192
  default-router 10.7.1.1
  dns-server 8.8.8.8
-no ip domain lookup
-ip cef
-no ipv6 cef
-crypto ikev2 proposal PROP-0701
+ exit
+
+ip access-list standard NAT-LAN
+ permit 10.7.1.0 0.0.0.63
+ exit
+
+ip nat inside source list NAT-LAN interface FastEthernet0/1 overload
+
+ip route 0.0.0.0 0.0.0.0 200.7.1.1
+ip route 10.7.1.64 255.255.255.224 10.7.1.98
+
+crypto ikev2 proposal IKEV2-PROP-0701
  encryption aes-cbc-256
  integrity sha256
  group 14
-crypto ikev2 policy POL-0701
- proposal PROP-0701
-crypto ikev2 keyring KR-0701
+ exit
+
+crypto ikev2 policy 10
+ proposal IKEV2-PROP-0701
+ exit
+
+crypto ikev2 keyring KEYRING-0701
  peer R2
   address 200.7.1.6
-  pre-shared-key Itla0701
-crypto ikev2 profile PROF-0701
+  pre-shared-key local <CLAVE_PSK>
+  pre-shared-key remote <CLAVE_PSK>
+ exit
+exit
+
+crypto ikev2 profile IKEV2-PROFILE-0701
  match identity remote address 200.7.1.6 255.255.255.255
  identity local address 200.7.1.2
  authentication remote pre-share
  authentication local pre-share
- keyring local KR-0701
+ keyring local KEYRING-0701
+ exit
+
 crypto ipsec transform-set TS-0701 esp-aes 256 esp-sha256-hmac
  mode tunnel
+ exit
+
 crypto ipsec profile IPSEC-0701
  set transform-set TS-0701
- set ikev2-profile PROF-0701
+ set ikev2-profile IKEV2-PROFILE-0701
+ exit
+
 interface Tunnel0
  description VPN HACIA ROUTER-2
  ip address 10.7.1.97 255.255.255.252
- no ip route-cache cef
  tunnel source FastEthernet0/1
- tunnel mode ipsec ipv4
  tunnel destination 200.7.1.6
+ tunnel mode ipsec ipv4
  tunnel protection ipsec profile IPSEC-0701
-interface FastEthernet0/0
- no ip address
- no ip route-cache cef
- speed auto
- duplex auto
-interface FastEthernet0/0.10
- description LAN USUARIOS VLAN 10
- encapsulation dot1Q 10
- ip address 10.7.1.1 255.255.255.192
- ip nat inside
-interface FastEthernet0/1
- description HACIA ISP
- ip address 200.7.1.2 255.255.255.252
- ip nat outside
- speed auto
- duplex auto
-ip nat inside source list NAT-LAN interface FastEthernet0/1 overload
-ip forward-protocol nd
-no ip http server
-no ip http secure-server
-ip route 0.0.0.0 0.0.0.0 200.7.1.1
-ip route 10.7.1.64 255.255.255.224 10.7.1.98
-ip access-list standard NAT-LAN
- permit 10.7.1.0 0.0.0.63
-banner motd ^C Lisbeth Gomez - 2025-0701 ^C
+ no shutdown
+ exit
+
 end
+write memory
