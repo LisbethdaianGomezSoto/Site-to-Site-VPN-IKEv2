@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="650" viewBox="0 0 1400 650">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#172b48"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#39d9f2"/></marker><style>.h{font:700 34px Arial;fill:#effaff}.sub{font:16px Arial;fill:#9abbd0}.t{font:700 22px Arial;fill:#effaff}.s{font:16px Arial;fill:#b4cfdf}.ip{font:15px monospace;fill:#67e7ff}.b{fill:#10263c;stroke:#3d9ec3;stroke-width:2;rx:18}.bad{fill:#2a1220;stroke:#ff6b8b;stroke-width:2;rx:18}.a{stroke:#39d9f2;stroke-width:4;fill:none}.v{stroke:#c084fc;stroke-width:5;stroke-dasharray:13 9;fill:none}.r{stroke:#ff6b8b;stroke-width:4;stroke-dasharray:8 8;fill:none}.lane{font:700 20px Arial;fill:#59e5ff}.lr{font:700 20px Arial;fill:#ff8fa8}</style></defs>
+<rect width="1400" height="650" fill="url(#bg)"/>
+<text x="70" y="70" class="h">SEGMENTACIÓN · VLAN 10 Y PORT SECURITY</text><text x="70" y="103" class="sub">Acceso de usuarios controlado en SW1 y gateway en la subinterfaz de R1</text>
+<rect x="60" y="180" width="250" height="130" class="b"/><text x="185" y="228" text-anchor="middle" class="t">PC-usuarios</text><text x="185" y="260" text-anchor="middle" class="ip">MAC 0050.7966.6800</text><text x="185" y="287" text-anchor="middle" class="ip">DHCP 10.7.1.11</text>
+<rect x="520" y="180" width="250" height="130" class="b"/><text x="645" y="228" text-anchor="middle" class="t">SW1</text><text x="645" y="260" text-anchor="middle" class="ip">VLAN 10 USUARIOS</text>
+<rect x="980" y="180" width="250" height="130" class="b"/><text x="1105" y="228" text-anchor="middle" class="t">R1</text><text x="1105" y="260" text-anchor="middle" class="ip">Fa0/0.10 · 10.7.1.1/26</text>
+<path d="M310 245H520" class="a"/><path d="M770 245H980" class="v"/>
+<text x="415" y="232" text-anchor="middle" class="ip">Gi0/1 · acceso</text><text x="415" y="275" text-anchor="middle" class="s">VLAN 10</text>
+<text x="875" y="232" text-anchor="middle" class="ip">Gi0/0 · trunk</text><text x="875" y="275" text-anchor="middle" class="s">802.1Q · VLAN 10</text>
+<rect x="330" y="380" width="740" height="200" class="b"/><text x="700" y="425" text-anchor="middle" class="t">Port Security en Gi0/1</text>
+<text x="700" y="468" text-anchor="middle" class="s">Máximo de direcciones MAC: 1</text><text x="700" y="498" text-anchor="middle" class="s">MAC sticky aprendida: 0050.7966.6800</text><text x="700" y="528" text-anchor="middle" class="s">Violación: shutdown · PortFast activo</text><text x="700" y="558" text-anchor="middle" class="ip">Security Violation Count: 0</text>
+</svg>

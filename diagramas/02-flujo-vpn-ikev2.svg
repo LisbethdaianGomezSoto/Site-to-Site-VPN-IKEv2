@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="650" viewBox="0 0 1400 650">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#172b48"/></linearGradient><style>
+.h{font:700 34px Arial;fill:#effaff}.sub{font:16px Arial;fill:#9abbd0}.t{font:700 22px Arial;fill:#effaff}.s{font:16px Arial;fill:#b4cfdf}.ip{font:15px monospace;fill:#67e7ff}.b{fill:#10263c;stroke:#3d9ec3;stroke-width:2;rx:18}.a{stroke:#39d9f2;stroke-width:4;fill:none}.v{stroke:#c084fc;stroke-width:5;stroke-dasharray:13 9;fill:none}</style></defs>
+<rect width="1400" height="650" fill="url(#bg)"/>
+<text x="70" y="70" class="h">ARQUITECTURA VPN · IKEv2 + VTI + IPsec</text><text x="70" y="103" class="sub">Negociación de seguridad y transporte cifrado entre las dos sedes</text>
+<rect x="90" y="200" width="300" height="240" class="b"/><text x="240" y="250" text-anchor="middle" class="t">R1 · SEDE USUARIOS</text><text x="240" y="290" text-anchor="middle" class="ip">200.7.1.2</text><text x="240" y="335" text-anchor="middle" class="s">IKEv2 Proposal / Policy</text><text x="240" y="365" text-anchor="middle" class="s">Keyring / Profile</text><text x="240" y="395" text-anchor="middle" class="ip">Tunnel0: 10.7.1.97</text>
+<rect x="1010" y="200" width="300" height="240" class="b"/><text x="1160" y="250" text-anchor="middle" class="t">R2 · SEDE SERVIDOR</text><text x="1160" y="290" text-anchor="middle" class="ip">200.7.1.6</text><text x="1160" y="335" text-anchor="middle" class="s">IKEv2 Proposal / Policy</text><text x="1160" y="365" text-anchor="middle" class="s">Keyring / Profile</text><text x="1160" y="395" text-anchor="middle" class="ip">Tunnel0: 10.7.1.98</text>
+<path d="M390 275H1010" class="a"/><path d="M390 350H1010" class="v"/><path d="M390 420H1010" class="a"/>
+<text x="700" y="255" text-anchor="middle" class="ip">IKEv2 · UDP/500</text><text x="700" y="330" text-anchor="middle" class="ip">IPsec ESP · tráfico cifrado</text><text x="700" y="400" text-anchor="middle" class="ip">VTI · red 10.7.1.96/30</text>
+<rect x="390" y="500" width="620" height="95" class="b"/><text x="700" y="538" text-anchor="middle" class="t">Parámetros criptográficos</text><text x="700" y="570" text-anchor="middle" class="s">AES-256-CBC · SHA-256 · DH Group 14 · ESP-AES-256 / SHA-256-HMAC</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="650" viewBox="0 0 1400 650">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#172b48"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#39d9f2"/></marker><style>.h{font:700 34px Arial;fill:#effaff}.sub{font:16px Arial;fill:#9abbd0}.t{font:700 22px Arial;fill:#effaff}.s{font:16px Arial;fill:#b4cfdf}.ip{font:15px monospace;fill:#67e7ff}.b{fill:#10263c;stroke:#3d9ec3;stroke-width:2;rx:18}.bad{fill:#2a1220;stroke:#ff6b8b;stroke-width:2;rx:18}.a{stroke:#39d9f2;stroke-width:4;fill:none}.v{stroke:#c084fc;stroke-width:5;stroke-dasharray:13 9;fill:none}.r{stroke:#ff6b8b;stroke-width:4;stroke-dasharray:8 8;fill:none}.lane{font:700 20px Arial;fill:#59e5ff}.lr{font:700 20px Arial;fill:#ff8fa8}</style></defs>
+<rect width="1400" height="650" fill="url(#bg)"/>
+<text x="70" y="70" class="h">PRUEBA DE CIFRADO · ESP FRENTE A ICMP</text><text x="70" y="103" class="sub">Captura en el enlace ISP Fa0/0 ↔ R1 Fa0/1 · filtro: esp || (icmp &amp;&amp; ip.addr == 8.8.8.8)</text>
+<rect x="70" y="150" width="610" height="400" class="b"/><text x="375" y="195" text-anchor="middle" class="t">ENTRE SEDES · CIFRADO</text>
+<text x="375" y="235" text-anchor="middle" class="ip">200.7.1.2 ⇄ 200.7.1.6</text>
+<rect x="105" y="270" width="150" height="70" fill="#17375a" stroke="#3d9ec3" stroke-width="2" rx="10"/><text x="180" y="300" text-anchor="middle" class="s">Cabecera IP</text><text x="180" y="324" text-anchor="middle" class="ip">WAN</text>
+<rect x="265" y="270" width="110" height="70" fill="#3a2260" stroke="#c084fc" stroke-width="2" rx="10"/><text x="320" y="300" text-anchor="middle" class="s">ESP</text><text x="320" y="324" text-anchor="middle" class="ip">SPI</text>
+<rect x="385" y="270" width="260" height="70" fill="#1b1f2e" stroke="#c084fc" stroke-width="2" rx="10"/><text x="515" y="300" text-anchor="middle" class="s">Datos cifrados</text><text x="515" y="324" text-anchor="middle" class="ip">AES-256 · SHA-256</text>
+<text x="375" y="400" text-anchor="middle" class="s">Protocolo: ESP</text><text x="375" y="430" text-anchor="middle" class="s">Origen y destino internos ocultos</text><text x="375" y="460" text-anchor="middle" class="s">Contenido ilegible para el ISP</text>
+<rect x="720" y="150" width="610" height="400" class="bad"/><text x="1025" y="195" text-anchor="middle" class="t">HACIA INTERNET · SIN CIFRAR</text>
+<text x="1025" y="235" text-anchor="middle" class="ip">200.7.1.2 → 8.8.8.8</text>
+<rect x="755" y="270" width="150" height="70" fill="#17375a" stroke="#3d9ec3" stroke-width="2" rx="10"/><text x="830" y="300" text-anchor="middle" class="s">Cabecera IP</text><text x="830" y="324" text-anchor="middle" class="ip">NAT 200.7.1.2</text>
+<rect x="915" y="270" width="110" height="70" fill="#4a1d2e" stroke="#ff6b8b" stroke-width="2" rx="10"/><text x="970" y="300" text-anchor="middle" class="s">ICMP</text><text x="970" y="324" text-anchor="middle" class="ip">echo</text>
+<rect x="1035" y="270" width="260" height="70" fill="#2a1220" stroke="#ff6b8b" stroke-width="2" rx="10"/><text x="1165" y="300" text-anchor="middle" class="s">Datos en claro</text><text x="1165" y="324" text-anchor="middle" class="ip">legibles en Wireshark</text>
+<text x="1025" y="400" text-anchor="middle" class="s">Protocolo: ICMP</text><text x="1025" y="430" text-anchor="middle" class="s">Origen traducido por NAT</text><text x="1025" y="460" text-anchor="middle" class="s">Contenido visible para el ISP</text>
+<text x="700" y="610" text-anchor="middle" class="sub">El tráfico entre sedes viaja protegido; el tráfico hacia 8.8.8.8 no.</text>
+</svg>

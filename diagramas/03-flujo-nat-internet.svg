@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="650" viewBox="0 0 1400 650">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#102b45"/></linearGradient><style>
+.h{font:700 34px Arial;fill:#effaff}.sub{font:16px Arial;fill:#9abbd0}.t{font:700 21px Arial;fill:#effaff}.s{font:16px Arial;fill:#b4cfdf}.ip{font:15px monospace;fill:#67e7ff}.b{fill:#10263c;stroke:#3d9ec3;stroke-width:2;rx:18}.a{stroke:#39d9f2;stroke-width:4;fill:none}.n{stroke:#fbbf24;stroke-width:4;stroke-dasharray:9 7;fill:none}</style></defs>
+<rect width="1400" height="650" fill="url(#bg)"/>
+<text x="70" y="70" class="h">FLUJO DE RED · DHCP, NAT/PAT Y SALIDA SIMULADA</text><text x="70" y="103" class="sub">Traducción de direcciones en ambas sedes y separación de las LAN privadas</text>
+<rect x="55" y="245" width="220" height="150" class="b"/><text x="165" y="290" text-anchor="middle" class="t">PC USUARIOS</text><text x="165" y="325" text-anchor="middle" class="ip">10.7.1.11/26</text><text x="165" y="360" text-anchor="middle" class="s">DHCP desde R1</text>
+<rect x="360" y="245" width="240" height="150" class="b"/><text x="480" y="290" text-anchor="middle" class="t">R1 · NAT/PAT</text><text x="480" y="325" text-anchor="middle" class="ip">Inside: 10.7.1.1</text><text x="480" y="360" text-anchor="middle" class="ip">Outside: 200.7.1.2</text>
+<rect x="730" y="245" width="240" height="150" class="b"/><text x="850" y="290" text-anchor="middle" class="t">ISP</text><text x="850" y="325" text-anchor="middle" class="ip">200.7.1.1 / 200.7.1.5</text><text x="850" y="360" text-anchor="middle" class="s">Sin rutas a LAN privadas</text>
+<rect x="1100" y="245" width="240" height="150" class="b"/><text x="1220" y="290" text-anchor="middle" class="t">R2 · NAT/PAT</text><text x="1220" y="325" text-anchor="middle" class="ip">Outside: 200.7.1.6</text><text x="1220" y="360" text-anchor="middle" class="ip">Inside: 10.7.1.65</text>
+<path d="M275 320H360M600 320H730M970 320H1100" class="a"/>
+<path d="M480 410V500H1220V410" class="n"/>
+<text x="850" y="535" text-anchor="middle" class="ip">VPN VTI / IPsec protege el tráfico entre las LAN</text>
+<rect x="535" y="555" width="630" height="65" class="b"/><text x="850" y="595" text-anchor="middle" class="s">Loopback ISP: 8.8.8.8/32 · destino de Internet simulado</text>
+</svg>

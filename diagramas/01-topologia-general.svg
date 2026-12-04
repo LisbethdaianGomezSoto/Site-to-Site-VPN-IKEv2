@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#102b45"/></linearGradient>
+ <linearGradient id="node" x2="1" y2="1"><stop stop-color="#132b43"/><stop offset="1" stop-color="#0b1728"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .h{font:700 34px Arial;fill:#eaf7ff}.sub{font:16px Arial;fill:#91b7d1}.t{font:700 21px Arial;fill:#eaf7ff}.s{font:15px Arial;fill:#a9c6d9}.ip{font:14px monospace;fill:#61e7ff}
+ .line{stroke:#36d9f5;stroke-width:4;fill:none;filter:url(#glow)}.vpn{stroke:#c084fc;stroke-width:5;stroke-dasharray:12 9;fill:none}
+ .box{fill:url(#node);stroke:#2e789e;stroke-width:2;rx:18}
+ </style>
+</defs>
+<rect width="1400" height="760" fill="url(#bg)"/>
+<g opacity=".13" stroke="#4b8eaf"><path d="M0 80H1400M0 160H1400M0 240H1400M0 320H1400M0 400H1400M0 480H1400M0 560H1400M0 640H1400"/><path d="M100 0V760M200 0V760M300 0V760M400 0V760M500 0V760M600 0V760M700 0V760M800 0V760M900 0V760M1000 0V760M1100 0V760M1200 0V760M1300 0V760"/></g>
+<text x="70" y="65" class="h">TOPOLOGÍA GENERAL · VPN SITE-TO-SITE</text><text x="70" y="96" class="sub">Lisbeth Gómez · 2025-0701 · GNS3 / Cisco IOS</text>
+<!-- nodes -->
+<rect x="55" y="280" width="190" height="130" class="box"/><text x="150" y="325" text-anchor="middle" class="t">PC-USUARIOS</text><text x="150" y="355" text-anchor="middle" class="ip">DHCP 10.7.1.11/26</text><text x="150" y="382" text-anchor="middle" class="s">Cliente VPCS</text>
+<rect x="300" y="280" width="190" height="130" class="box"/><text x="395" y="325" text-anchor="middle" class="t">SW1</text><text x="395" y="355" text-anchor="middle" class="ip">VLAN 10 · 802.1Q</text><text x="395" y="382" text-anchor="middle" class="s">Port Security</text>
+<rect x="550" y="255" width="210" height="180" class="box"/><text x="655" y="305" text-anchor="middle" class="t">R1-LGOMEZ</text><text x="655" y="338" text-anchor="middle" class="ip">LAN .1 · WAN .2</text><text x="655" y="370" text-anchor="middle" class="ip">Tunnel0 .97</text><text x="655" y="405" text-anchor="middle" class="s">DHCP · NAT · IKEv2</text>
+<rect x="850" y="255" width="210" height="180" class="box"/><text x="955" y="305" text-anchor="middle" class="t">ISP</text><text x="955" y="338" text-anchor="middle" class="ip">WAN .1 / .5</text><text x="955" y="370" text-anchor="middle" class="ip">Loopback 8.8.8.8</text><text x="955" y="405" text-anchor="middle" class="s">Internet simulado</text>
+<rect x="1150" y="255" width="210" height="180" class="box"/><text x="1255" y="305" text-anchor="middle" class="t">R2-LGOMEZ</text><text x="1255" y="338" text-anchor="middle" class="ip">WAN .6 · LAN .65</text><text x="1255" y="370" text-anchor="middle" class="ip">Tunnel0 .98</text><text x="1255" y="405" text-anchor="middle" class="s">NAT · IKEv2</text>
+<rect x="1150" y="535" width="210" height="125" class="box"/><text x="1255" y="578" text-anchor="middle" class="t">SERVIDOR WEB</text><text x="1255" y="608" text-anchor="middle" class="ip">10.7.1.66/27</text><text x="1255" y="635" text-anchor="middle" class="s">SSH · HTTP · HTTPS</text>
+<!-- connections -->
+<path d="M245 345H300M490 345H550M760 345H850M1060 345H1150" class="line"/>
+<path d="M655 455 C750 570 1120 570 1255 455" class="vpn"/>
+<path d="M1255 435V535" class="line"/>
+<text x="955" y="520" text-anchor="middle" class="ip">VTI / IPsec ESP cifrado</text>
+<text x="150" y="700" class="sub">LAN usuarios: 10.7.1.0/26</text><text x="1250" y="700" text-anchor="middle" class="sub">LAN servidor: 10.7.1.64/27</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#050b16"/><stop offset=".55" stop-color="#0b2440"/><stop offset="1" stop-color="#102f4b"/></linearGradient><filter id="gl"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1600" height="420" fill="url(#g)"/>
+<g stroke="#1c7394" opacity=".3"><path d="M0 80H1600M0 160H1600M0 240H1600M0 320H1600M160 0V420M320 0V420M480 0V420M640 0V420M800 0V420M960 0V420M1120 0V420M1280 0V420M1440 0V420"/></g>
+<g fill="none" stroke="#34d9f5" stroke-width="3" filter="url(#gl)"><path d="M1050 70L1190 150L1360 85L1490 180L1330 300L1150 260L1050 70"/><path d="M1190 150L1330 300M1360 85L1330 300"/></g>
+<g fill="#071522" stroke="#50e5ff" stroke-width="3"><circle cx="1050" cy="70" r="13"/><circle cx="1190" cy="150" r="13"/><circle cx="1360" cy="85" r="13"/><circle cx="1490" cy="180" r="13"/><circle cx="1330" cy="300" r="13"/><circle cx="1150" cy="260" r="13"/></g>
+<text x="85" y="145" fill="#eafaff" font-family="Arial" font-size="54" font-weight="700">CISCO NETWORK SECURITY LAB</text>
+<text x="85" y="220" fill="#59e5ff" font-family="Arial" font-size="42" font-weight="700">VPN SITE-TO-SITE · IPsec · IKEv2</text>
+<text x="88" y="285" fill="#a8c8dc" font-family="Arial" font-size="25">GNS3  |  VTI  |  NAT/PAT  |  DHCP  |  VLAN  |  PORT SECURITY</text>
+<text x="88" y="350" fill="#eafaff" font-family="Arial" font-size="22">LISBETH GÓMEZ  ·  2025-0701</text>
+</svg>

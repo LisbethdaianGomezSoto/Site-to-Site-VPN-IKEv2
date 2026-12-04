@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="650" viewBox="0 0 1400 650">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#172b48"/></linearGradient><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#39d9f2"/></marker><style>.h{font:700 34px Arial;fill:#effaff}.sub{font:16px Arial;fill:#9abbd0}.t{font:700 22px Arial;fill:#effaff}.s{font:16px Arial;fill:#b4cfdf}.ip{font:15px monospace;fill:#67e7ff}.b{fill:#10263c;stroke:#3d9ec3;stroke-width:2;rx:18}.bad{fill:#2a1220;stroke:#ff6b8b;stroke-width:2;rx:18}.a{stroke:#39d9f2;stroke-width:4;fill:none}.v{stroke:#c084fc;stroke-width:5;stroke-dasharray:13 9;fill:none}.r{stroke:#ff6b8b;stroke-width:4;stroke-dasharray:8 8;fill:none}.lane{font:700 20px Arial;fill:#59e5ff}.lr{font:700 20px Arial;fill:#ff8fa8}</style></defs>
+<rect width="1400" height="650" fill="url(#bg)"/>
+<text x="70" y="70" class="h">DEPENDENCIA DEL TÚNEL · USUARIO → SERVIDOR</text><text x="70" y="103" class="sub">El destino 10.7.1.66 solo es alcanzable mientras Tunnel0 está activo</text>
+<text x="70" y="170" class="lane">TÚNEL ACTIVO</text>
+<rect x="60" y="190" width="210" height="110" class="b"/><text x="165" y="235" text-anchor="middle" class="t">PC-usuarios</text><text x="165" y="268" text-anchor="middle" class="ip">10.7.1.11</text>
+<rect x="360" y="190" width="210" height="110" class="b"/><text x="465" y="235" text-anchor="middle" class="t">R1</text><text x="465" y="268" text-anchor="middle" class="ip">Tunnel0 .97</text>
+<rect x="830" y="190" width="210" height="110" class="b"/><text x="935" y="235" text-anchor="middle" class="t">R2</text><text x="935" y="268" text-anchor="middle" class="ip">Tunnel0 .98</text>
+<rect x="1130" y="190" width="210" height="110" class="b"/><text x="1235" y="235" text-anchor="middle" class="t">Servidor WEB</text><text x="1235" y="268" text-anchor="middle" class="ip">10.7.1.66</text>
+<path d="M270 245H360" class="a" marker-end="url(#ar)"/><path d="M570 245H830" class="v"/><path d="M1040 245H1130" class="a" marker-end="url(#ar)"/>
+<text x="700" y="232" text-anchor="middle" class="ip">VTI · ESP cifrado</text><text x="700" y="275" text-anchor="middle" class="s">ruta 10.7.1.64/27 vía 10.7.1.98</text>
+<text x="70" y="390" class="lr">TÚNEL ABAJO (shutdown en R1)</text>
+<rect x="60" y="410" width="210" height="110" class="b"/><text x="165" y="455" text-anchor="middle" class="t">PC-usuarios</text><text x="165" y="488" text-anchor="middle" class="ip">10.7.1.11</text>
+<rect x="360" y="410" width="210" height="110" class="b"/><text x="465" y="455" text-anchor="middle" class="t">R1</text><text x="465" y="488" text-anchor="middle" class="ip">Tunnel0 down</text>
+<rect x="830" y="410" width="210" height="110" class="bad"/><text x="935" y="455" text-anchor="middle" class="t">ISP</text><text x="935" y="488" text-anchor="middle" class="ip">200.7.1.1</text>
+<path d="M270 465H360" class="a" marker-end="url(#ar)"/><path d="M570 465H830" class="r"/>
+<text x="700" y="452" text-anchor="middle" class="s">ruta por defecto</text><text x="700" y="495" text-anchor="middle" class="ip">sin ruta a 10.7.1.64/27</text>
+<text x="1235" y="455" text-anchor="middle" class="lr" font-size="22">ICMP tipo 3, código 1</text><text x="1235" y="488" text-anchor="middle" class="s">host unreachable</text>
+<text x="70" y="590" class="sub">El ISP no conoce las redes privadas, por eso responde destination host unreachable cuando el túnel está abajo.</text>
+</svg>

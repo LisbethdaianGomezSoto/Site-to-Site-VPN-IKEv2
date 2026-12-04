@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150">
+<defs><linearGradient id="g" x2="1"><stop stop-color="#0b2440"/><stop offset="1" stop-color="#16406b"/></linearGradient><filter id="gl"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="3" y="3" width="994" height="144" rx="26" fill="url(#g)" stroke="#34d9f5" stroke-width="3"/>
+<circle cx="115" cy="75" r="46" fill="#071522" stroke="#50e5ff" stroke-width="4" filter="url(#gl)"/>
+<path d="M100 52L100 98L140 75Z" fill="#50e5ff"/>
+<text x="195" y="68" fill="#eafaff" font-family="Arial" font-size="38" font-weight="700">VER VIDEO DE LA DEMOSTRACIÓN</text>
+<text x="197" y="108" fill="#8fd9ec" font-family="Arial" font-size="22">YouTube · demostración en vivo de los 5 objetivos · máx. 10 min</text>
+</svg>
