@@ -91,4 +91,3 @@ Desde un equipo con cliente SSH:
 ssh lgomez@10.7.1.66
 ```
 
-La autenticación SSH depende de la cuenta y contraseña o llave configurada localmente. No publicar contraseñas, llaves privadas ni archivos de certificado privado en el repositorio.
