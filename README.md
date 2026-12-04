@@ -60,8 +60,6 @@ El laboratorio integra direccionamiento IPv4, conectividad entre LAN, rutas por 
 
 </div>
 
-La topología construida en GNS3 incluye el nombre y la matrícula de la estudiante. Se observan las dos sedes separadas por el ISP: a la izquierda la sede de usuarios (PC-usuarios, SW1 y R-1) y a la derecha la sede del servidor (R-2 y SERVIDOR-WEB). Cada enlace muestra las interfaces utilizadas.
-
 <div align="center">
 
 <img src="diagramas/01-topologia-general.svg" alt="Diagrama de topología general" width="100%">
